@@ -27,10 +27,10 @@ algorithms, data structures, and SQL skills.
 
 | Metric | Count |
 |---|---:|
-| Total Problems | 17 |
-| Java | 17 |
+| Total Problems | 18 |
+| Java | 18 |
 | SQL | 0 |
-| Easy | 9 |
+| Easy | 10 |
 | Medium | 8 |
 | Hard | 0 |
 
